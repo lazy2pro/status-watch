@@ -1,19 +1,19 @@
 {
   "initialized": true,
-  "checked_at": "2026-12-07T18:55:12.615434+00:00",
+  "checked_at": "2026-12-07T19:01:06.357414+00:00",
   "active": {
     "Microsoft 365:m365:eacd93ef535d24a994019412": {
-      "signature": "de6a0582229e314dcd0e2a5e529c4661a2f8215d94d570cc8a9b08eb5cd92a56",
+      "signature": "c4169191a5f93205b80c091d20011db718cf7e95dc016688a0ec67aa6a56e793",
       "incident": {
         "id": "m365:eacd93ef535d24a994019412",
         "name": "Microsoft Admin Center",
         "status": "investigating",
         "impact": "unknown",
-        "updated_at": "2026-12-07T18:45:00+00:00",
+        "updated_at": "2026-12-07T19:00:00+00:00",
         "url": "https://status.cloud.microsoft/",
         "body": "<div>This site is updated when service issues are preventing tenant administrators from accessing Service health in the Microsoft 365 admin center. Alternatively, customers can reference&nbsp;<a target=\"_blank\" href=\"https://www.twitter.com/MSFT365Status\">https://www.twitter.com/MSFT365Status</a>&nbsp;for additional insights into widespread, active incidents.</div>",
         "source_status": "Available",
-        "published_at": "Mon, 07 Dec 2026 18:45:00 Z",
+        "published_at": "Mon, 07 Dec 2026 19:00:00 Z",
         "first_observed_at": "2026-11-13T00:57:06.252189+00:00",
         "first_observed_basis": "repository state 3ac7fcc023fcef200173f21136ed457559b94d32; observed, not official incident start",
         "severity_assessment": {
@@ -219,13 +219,13 @@
       }
     },
     "Cloudflare:component:2htqrtyxmmtr": {
-      "signature": "d033cd8c6a0838378f28323c05fb6206d5f517ebc0d7c5b76b7fd968f988dfa5",
+      "signature": "39368120937aad6607f16660af62088774383afdb3cd777ca27627074d3656ef",
       "incident": {
         "id": "component:2htqrtyxmmtr",
         "name": "Arica, Chile - (ARI) status",
         "status": "partial_outage",
         "impact": "partial_outage",
-        "updated_at": "2026-12-07T17:28:06.387Z",
+        "updated_at": "2026-12-07T18:58:06.357Z",
         "url": "https://www.cloudflarestatus.com/",
         "body": "",
         "first_observed_at": "2026-12-07T17:30:12.053024+00:00",
@@ -505,13 +505,13 @@
       }
     },
     "Cloudflare:component:d9znrq17k6ny": {
-      "signature": "ed1c527e5e3b9c2f776438b111ef158b61a7d17d39eb5f2b79775e62c3a1600f",
+      "signature": "eefa4cfccf56233fb98a4b7a6e43fcbbe1c42c045189ad88d2b40a3380da0554",
       "incident": {
         "id": "component:d9znrq17k6ny",
         "name": "Chennai, India - (MAA) status",
         "status": "under_maintenance",
         "impact": "under_maintenance",
-        "updated_at": "2026-12-07T18:54:28.213Z",
+        "updated_at": "2026-12-07T19:00:06.750Z",
         "url": "https://www.cloudflarestatus.com/",
         "body": "",
         "first_observed_at": "2026-12-07T17:30:12.053562+00:00",
@@ -1024,6 +1024,32 @@
         "basis": "한국으로 특정되지 않은 지역 구성요소"
       }
     },
+    "Cloudflare:component:gw5dtkqqr4lv": {
+      "signature": "4135c46fb38b0036e4bce60720710050a618e72642c4414eba219c4b62fa6ebc",
+      "incident": {
+        "id": "component:gw5dtkqqr4lv",
+        "name": "Ho Chi Minh City, Vietnam - (SGN) status",
+        "status": "under_maintenance",
+        "impact": "under_maintenance",
+        "updated_at": "2026-12-07T18:58:06.357Z",
+        "url": "https://www.cloudflarestatus.com/",
+        "body": "",
+        "first_observed_at": "2026-12-07T19:00:24.731496+00:00",
+        "first_observed_basis": "monitor observation",
+        "severity_assessment": {
+          "rank": 4,
+          "icon": "🔵",
+          "label": "점검",
+          "basis": "공식 점검 상태",
+          "source": "vendor"
+        }
+      },
+      "service": "Cloudflare",
+      "korea_impact": {
+        "confirmed": false,
+        "basis": "한국으로 특정되지 않은 지역 구성요소"
+      }
+    },
     "Cloudflare:component:wf2gdmxg7cv3": {
       "signature": "511149642dd0f080a3ea19db24e255a62246e40a534fd8993569ed61b095515f",
       "incident": {
@@ -1232,6 +1258,32 @@
         "basis": "한국으로 특정되지 않은 지역 구성요소"
       }
     },
+    "Cloudflare:component:k69cfw8f0nwj": {
+      "signature": "249ad7302e9a71b33f757774293a1dc71630106b46346d221f80d361a7ab6eef",
+      "incident": {
+        "id": "component:k69cfw8f0nwj",
+        "name": "Kanpur, India - (KNU) status",
+        "status": "partial_outage",
+        "impact": "partial_outage",
+        "updated_at": "2026-12-07T19:00:06.750Z",
+        "url": "https://www.cloudflarestatus.com/",
+        "body": "",
+        "first_observed_at": "2026-12-07T19:00:24.731762+00:00",
+        "first_observed_basis": "monitor observation",
+        "severity_assessment": {
+          "rank": 1,
+          "icon": "🟠",
+          "label": "주요",
+          "basis": "공식 주요 영향·일부 장애",
+          "source": "vendor"
+        }
+      },
+      "service": "Cloudflare",
+      "korea_impact": {
+        "confirmed": false,
+        "basis": "한국으로 특정되지 않은 지역 구성요소"
+      }
+    },
     "Cloudflare:component:gqhgn4jwr94s": {
       "signature": "2de2fd9ebcce4ae90cc5b41ed01bbbd8e4769c706f5c0bc5b3585a8619d59b23",
       "incident": {
@@ -1295,6 +1347,32 @@
         "url": "https://www.cloudflarestatus.com/",
         "body": "",
         "first_observed_at": "2026-12-07T18:35:11.767219+00:00",
+        "first_observed_basis": "monitor observation",
+        "severity_assessment": {
+          "rank": 4,
+          "icon": "🔵",
+          "label": "점검",
+          "basis": "공식 점검 상태",
+          "source": "vendor"
+        }
+      },
+      "service": "Cloudflare",
+      "korea_impact": {
+        "confirmed": false,
+        "basis": "한국으로 특정되지 않은 지역 구성요소"
+      }
+    },
+    "Cloudflare:component:hr78s04g1r5b": {
+      "signature": "6ea67b1edc5682cc535f716d0c12d9a1c3bf46f3a2c61b43846ee5d699e86aaa",
+      "incident": {
+        "id": "component:hr78s04g1r5b",
+        "name": "Kuala Lumpur, Malaysia - (KUL) status",
+        "status": "under_maintenance",
+        "impact": "under_maintenance",
+        "updated_at": "2026-12-07T18:58:37.150Z",
+        "url": "https://www.cloudflarestatus.com/",
+        "body": "",
+        "first_observed_at": "2026-12-07T19:00:24.731878+00:00",
         "first_observed_basis": "monitor observation",
         "severity_assessment": {
           "rank": 4,
@@ -1379,6 +1457,32 @@
           "icon": "🔵",
           "label": "점검",
           "basis": "공식 점검 상태",
+          "source": "vendor"
+        }
+      },
+      "service": "Cloudflare",
+      "korea_impact": {
+        "confirmed": false,
+        "basis": "한국으로 특정되지 않은 지역 구성요소"
+      }
+    },
+    "Cloudflare:component:cgpftq0mp2h5": {
+      "signature": "d6b39d9ce9a347d531486878e25b25784fba78b1052d707a3eb6c501866e61fa",
+      "incident": {
+        "id": "component:cgpftq0mp2h5",
+        "name": "Richmond, United States - (RIC) status",
+        "status": "partial_outage",
+        "impact": "partial_outage",
+        "updated_at": "2026-12-07T18:58:06.357Z",
+        "url": "https://www.cloudflarestatus.com/",
+        "body": "",
+        "first_observed_at": "2026-12-07T19:00:24.732002+00:00",
+        "first_observed_basis": "monitor observation",
+        "severity_assessment": {
+          "rank": 1,
+          "icon": "🟠",
+          "label": "주요",
+          "basis": "공식 주요 영향·일부 장애",
           "source": "vendor"
         }
       },
@@ -1753,13 +1857,13 @@
       }
     },
     "Cloudflare:component:v4s7np92f0dh": {
-      "signature": "40520248aaa64f4a1abd6b3c10901ac478f4bcaa6a76f69708761616d0d23ad5",
+      "signature": "74bb7305f330cb4dbb5299351e510f0542ba373bcf2b4b003f554e980c6682aa",
       "incident": {
         "id": "component:v4s7np92f0dh",
         "name": "Seoul, South Korea - (ICN) status",
         "status": "under_maintenance",
         "impact": "under_maintenance",
-        "updated_at": "2026-12-07T18:54:28.213Z",
+        "updated_at": "2026-12-07T18:55:57.885Z",
         "url": "https://www.cloudflarestatus.com/",
         "body": "",
         "first_observed_at": "2026-12-07T17:15:16.067614+00:00",
@@ -1856,14 +1960,40 @@
         "basis": "한국 영향 근거 미확인"
       }
     },
+    "Cloudflare:component:t5lpi0dun1rg": {
+      "signature": "1d1750ffee22e5217b97f4311f35da409f4dfaa46a3717040e8eeb216ce1c764",
+      "incident": {
+        "id": "component:t5lpi0dun1rg",
+        "name": "Monterrey, Mexico - (MTY) status",
+        "status": "partial_outage",
+        "impact": "partial_outage",
+        "updated_at": "2026-12-07T18:58:06.357Z",
+        "url": "https://www.cloudflarestatus.com/",
+        "body": "",
+        "first_observed_at": "2026-12-07T19:00:24.732608+00:00",
+        "first_observed_basis": "monitor observation",
+        "severity_assessment": {
+          "rank": 1,
+          "icon": "🟠",
+          "label": "주요",
+          "basis": "공식 주요 영향·일부 장애",
+          "source": "vendor"
+        }
+      },
+      "service": "Cloudflare",
+      "korea_impact": {
+        "confirmed": false,
+        "basis": "한국으로 특정되지 않은 지역 구성요소"
+      }
+    },
     "Cloudflare:component:rmjk2n758yzc": {
-      "signature": "27daa56ed2aea71bc8187c076ab77dff6abac369315963cc1d44779fab608478",
+      "signature": "7e7e3ee89a2b19dc4ca990e33108b375c3962dfc17c2f73c978736312831aeeb",
       "incident": {
         "id": "component:rmjk2n758yzc",
         "name": "Tokyo, Japan - (NRT) status",
         "status": "under_maintenance",
         "impact": "under_maintenance",
-        "updated_at": "2026-12-07T18:54:28.213Z",
+        "updated_at": "2026-12-07T18:55:57.885Z",
         "url": "https://www.cloudflarestatus.com/",
         "body": "",
         "first_observed_at": "2026-12-07T17:15:16.067784+00:00",
@@ -2089,107 +2219,194 @@
         "confirmed": false,
         "basis": "한국으로 특정되지 않은 지역 구성요소"
       }
+    },
+    "Cloudflare:component:cy2hswvcdlb8": {
+      "signature": "c17d2970c507611ddc62b0e592038f4de66608afe7bc9c01f9d87aacd7a8bdb9",
+      "incident": {
+        "id": "component:cy2hswvcdlb8",
+        "name": "Bhubaneswar, India - (BBI) status",
+        "status": "partial_outage",
+        "impact": "partial_outage",
+        "updated_at": "2026-12-07T19:00:06.750Z",
+        "url": "https://www.cloudflarestatus.com/",
+        "body": "",
+        "first_observed_at": "2026-12-07T19:00:24.733283+00:00",
+        "first_observed_basis": "monitor observation",
+        "severity_assessment": {
+          "rank": 1,
+          "icon": "🟠",
+          "label": "주요",
+          "basis": "공식 주요 영향·일부 장애",
+          "source": "vendor"
+        }
+      },
+      "service": "Cloudflare",
+      "korea_impact": {
+        "confirmed": false,
+        "basis": "한국으로 특정되지 않은 지역 구성요소"
+      }
+    },
+    "Cloudflare:component:0bnls29mcbkc": {
+      "signature": "63995a8b0e2a3458703dd588eb2c45a428eb5faf2130497bbf8364a2ee5c78ea",
+      "incident": {
+        "id": "component:0bnls29mcbkc",
+        "name": "Astana, Kazakhstan - (NQZ) status",
+        "status": "under_maintenance",
+        "impact": "under_maintenance",
+        "updated_at": "2026-12-07T19:00:06.750Z",
+        "url": "https://www.cloudflarestatus.com/",
+        "body": "",
+        "first_observed_at": "2026-12-07T19:00:24.733324+00:00",
+        "first_observed_basis": "monitor observation",
+        "severity_assessment": {
+          "rank": 4,
+          "icon": "🔵",
+          "label": "점검",
+          "basis": "공식 점검 상태",
+          "source": "vendor"
+        }
+      },
+      "service": "Cloudflare",
+      "korea_impact": {
+        "confirmed": false,
+        "basis": "한국으로 특정되지 않은 지역 구성요소"
+      }
+    },
+    "Cloudflare:component:u7g196hop024": {
+      "signature": "82bedbb7bd17c873b7cf6fba7490a4aea3379bee9d60309c2fc4a48331fd11c3",
+      "incident": {
+        "id": "component:u7g196hop024",
+        "name": "Nagaon, India - (TEZ) status",
+        "status": "partial_outage",
+        "impact": "partial_outage",
+        "updated_at": "2026-12-07T18:58:06.357Z",
+        "url": "https://www.cloudflarestatus.com/",
+        "body": "",
+        "first_observed_at": "2026-12-07T19:00:24.733346+00:00",
+        "first_observed_basis": "monitor observation",
+        "severity_assessment": {
+          "rank": 1,
+          "icon": "🟠",
+          "label": "주요",
+          "basis": "공식 주요 영향·일부 장애",
+          "source": "vendor"
+        }
+      },
+      "service": "Cloudflare",
+      "korea_impact": {
+        "confirmed": false,
+        "basis": "한국으로 특정되지 않은 지역 구성요소"
+      }
     }
   },
   "seen": [
-    "ef04ed22de05e8f21ac1fffbea931b4426edf93c7515da791ca5291c054308b4",
-    "0f78cbdffa53a833a1c567884af9fbed937eececbd406331207a53355e2c6f2a",
-    "083f4ff82d859a487db5a3706d0749295a2249052214125a2f973bf128f62b75",
-    "683f7dde111be78df4521fff4a5f8064989db82468a9989cc4acaf2cbe15324e",
-    "43dcd0602496ee4c6812d653d86c4964c90f70a61048539d0bc82b3293de69d3",
-    "8924751bc72954c2a8964956f349837a865e90bb0b88dc3e2155fc6c28b7f1b3",
+    "8fa8bc18b0ec082466c68d714048a983dba900c20a2b87b620d102fbe81959bf",
+    "f23021efe582ec11bdb6fb70b077d76632fa2113b6ead0bf57da72c7e04529e9",
     "d3617062f85b55051a6097dfd805ebfb22b452becc69725cfca1600c4f41615d",
-    "f71a1bd0c73df129780f62a4c9b0bbef43fcabcd5fed51a01058551c58caaa88",
-    "9e8f09c42c8cc9e6f519aaa75cbf77fc0cb1af93b4f415a09a6a963cdfbc6d6a",
-    "d6ed73c5772be4aaded4e2aa81bb617ff2c601a0780ba8118003d07c12b7e904",
-    "ab3fb7c478428730b0ca9549d0e8ba40d3c6b08b67d1d32eba14d83f726da89b",
     "de7728ad10181c1281a6ea55eff6d582fc48ecb400767526a37aa267b240a8d5",
+    "46007c4c8af65389c996721cff1d44fafd970958496565f5adba32e111467a2a",
+    "42087a9ac74a3551d62de1926ea1481ee0d137df3de6f07bbc92c507dd0af003",
+    "94c5f4cb7e6a3813eb8c329fc3cd1a5bfacab11ea75e78ac3b8d12e58885193c",
+    "88080fcfd00d73bdebcc74247b3ec0958d8a8de838edcae210c41dc122103095",
+    "eb8b372fb074edd7fda0ee79e23a6bf255afd93d285d2a6c89a598739e5326ad",
+    "3159fcc33fb77d13054ddaf6bb3e5cc16cd95130b804e12fc87ba00917232818",
     "e5252ea49ad14ec5bac58549978b9f482f13f12dc77ea64413801fcb23e8fc60",
-    "de6a0582229e314dcd0e2a5e529c4661a2f8215d94d570cc8a9b08eb5cd92a56",
+    "0842d1603ff4a6dc7c53923bb869a2c98631417a07bcb09186f44491cb845791",
+    "a6f6b303b4fa3e866f7f8b5d6bd30b6422d26c0cf39b7b7260e7146a5040b0d3",
+    "656fc9f77d950c6d0bc1045706db52f011fe3802a56c38fa0b17d6b2f86937a2",
+    "13e8cef4787561056a19787d76d038307bf210ea5142b27a8fc98d77e7004ba9",
+    "0591edc21edec876cdefbf3c4c67ca2790533e8e2d25bb9e98c127881760ee6e",
+    "faa5cbbb601177ae8204b69ed7828b4983bcbadb41290ec320618c0994b8f588",
+    "dd9a9b4f972405afc51078bd8d87d367478e549a19608de909fcf662dc28a22a",
+    "9f109cf7a74eb94a24caca1ee2e64fa8d2024dea5a8732117af966a030c1f0f6",
+    "5d90d9f4f65a778994600875de36dfe26a535df098c6e85713868e4087d6a545",
+    "59a63d717d3967a602755beddd031c4363d933001d66cb0d59708a14318dfe05",
+    "601c837264985109a9a6aeaeca7e5f1c0ff58a3e42f894e4fd7f86fc3efcd279",
+    "7b4cc2760b3399e4ac2b9f48391903e11b3c2d20415245a266dacc8523f44873",
+    "a6b33d3af2021b5bcef33549578d4da44869716265393c48e74bc2405bf4cd16",
+    "f70fe92c56f8907c5b6c2e35d555971c76e3a9bf6f9ce348a4b0877d3e18dc1f",
+    "f71a1bd0c73df129780f62a4c9b0bbef43fcabcd5fed51a01058551c58caaa88",
+    "d20e4ba58112c935540f2147da1b4132b7499d5797aed8c360a714527b19e1f2",
+    "abeb92632324ac150d4d64a2c9a2f2b1dae2b9cbd57b57534d6b24b1eafc8c4f",
+    "0113562eae48ee38e617de1d09469afbd1d8dae57d95b92e1a1818a77bc55d60",
+    "0f78cbdffa53a833a1c567884af9fbed937eececbd406331207a53355e2c6f2a",
+    "161f075e9795a5707b70883276bac4ab52d46f249f9c705726e28bee47e93a2d",
+    "8924751bc72954c2a8964956f349837a865e90bb0b88dc3e2155fc6c28b7f1b3",
+    "9083b8cb38f05085c5d0e2bd708b59d2819190e5d6745ddd8ef8600d28155e55",
+    "fdbdbea3d94eaadec2d340b0e79ec68cfb3465bc8e5b1019fc1ed1bb85ffb105",
+    "083f4ff82d859a487db5a3706d0749295a2249052214125a2f973bf128f62b75",
+    "1c2356e2aa09fa2ac556924a3e258288a9a799997ab1d88698b94a6320da8340",
+    "7292414541e1872beb294c4708b3ea9eb0b5e6e58f9541fbcda04fc49bcadb8b",
+    "fa86db51cd831cf489b587cf61e92e398c6acef551ca0a9d2602949480f894fc",
+    "241547b424ab85a64476d587b871d33be65657160cbadb14a686d4ef5523b152",
+    "91d71d4435de1e2ba6a373c57513ce530bafc9fa1ba180d2ae9461bb489e2bcd",
+    "d164da5ccd340cb7f8d2b602e52b21d90239d91c744ea0798ccbe1302831891e",
+    "2de2fd9ebcce4ae90cc5b41ed01bbbd8e4769c706f5c0bc5b3585a8619d59b23",
+    "ef04ed22de05e8f21ac1fffbea931b4426edf93c7515da791ca5291c054308b4",
+    "43dcd0602496ee4c6812d653d86c4964c90f70a61048539d0bc82b3293de69d3",
+    "953cae923371fa86ab16ff10ae0cdd14522b4f97b1df59e0bbba5cb756a793f0",
+    "f6ca850ce9a002fac4ba4c30c6580d45ad1012e1c1683af088f8dd20902b7f16",
+    "2ebeb739b106b298ed9b451d7c9e9189ddf3279abb40798ce736c344e5bc4003",
+    "49e370af761ccdd0b80b98ef4657368170701f1dc43edba67e5798c496f69d24",
+    "61566de96d4c0e2248187e5af217b581758f095082a4ce2f3f76651536bc3eb4",
+    "683f7dde111be78df4521fff4a5f8064989db82468a9989cc4acaf2cbe15324e",
+    "02ed8f28dbb0378ce0207e5a92d3a22ef2601391eadac4ad7c0c4ffde2bcba16",
+    "cd535b120b466d58071ee5a1ee460ef92dfa904195c09f999050eef5d4b7790f",
+    "5f2e4d69519b88edafd3fd4f9c517d2745450ea896972e4dda3784dbfba2b6a8",
+    "ab3fb7c478428730b0ca9549d0e8ba40d3c6b08b67d1d32eba14d83f726da89b",
+    "66712a818a209af5f73435b63efdf0e7efbf79ed9a39de04488f700eccbb4791",
+    "1ade2713707813f335aa872f6250aa0ac66aaee3bcddfeb9bd6aa9dccbc16dd5",
+    "8e9f500e58a3e2925a010a03cfe995194b07f6d2dc925246466babe715dff30b",
+    "4b5ca318dc69561b7db3bf9282676317c104f72ca65dd1b22761bcb131787adf",
+    "39f40c6cb8b818a97d13090e18c14bff7e58fe5f86ea8e83781f911cd77e2b0e",
     "cab6a2871f9194bc42aa9b827162ea0bf9936cd9966e3519d6d2a318f7146de9",
     "43a0e3c32929c9d1c25a81a05235b0e97d9ef78091b8c65d11b533bccb37e0e5",
-    "02ed8f28dbb0378ce0207e5a92d3a22ef2601391eadac4ad7c0c4ffde2bcba16",
-    "3159fcc33fb77d13054ddaf6bb3e5cc16cd95130b804e12fc87ba00917232818",
-    "49e370af761ccdd0b80b98ef4657368170701f1dc43edba67e5798c496f69d24",
-    "2ebeb739b106b298ed9b451d7c9e9189ddf3279abb40798ce736c344e5bc4003",
-    "66c557287b97690aabac1ff5a6ee35ef907d5924ff46bfdda031f54653e9309e",
-    "fa86db51cd831cf489b587cf61e92e398c6acef551ca0a9d2602949480f894fc",
-    "161f075e9795a5707b70883276bac4ab52d46f249f9c705726e28bee47e93a2d",
-    "f70fe92c56f8907c5b6c2e35d555971c76e3a9bf6f9ce348a4b0877d3e18dc1f",
-    "9083b8cb38f05085c5d0e2bd708b59d2819190e5d6745ddd8ef8600d28155e55",
-    "0fe4457622a26d0658a42720ca39e6e84e0bf683c241b584b1d73f769d6a86e4",
     "26c9f364aa9bf42ab137569677757184a50a1fbbc63939dc610046402b702c5c",
-    "f6ca850ce9a002fac4ba4c30c6580d45ad1012e1c1683af088f8dd20902b7f16",
-    "1843d230520e16a04cc3ff787c5c6e405dd13c3a8b2b3760f49412c20cb033f6",
-    "2de2fd9ebcce4ae90cc5b41ed01bbbd8e4769c706f5c0bc5b3585a8619d59b23",
-    "1ade2713707813f335aa872f6250aa0ac66aaee3bcddfeb9bd6aa9dccbc16dd5",
-    "46007c4c8af65389c996721cff1d44fafd970958496565f5adba32e111467a2a",
-    "8e9f500e58a3e2925a010a03cfe995194b07f6d2dc925246466babe715dff30b",
-    "a6f6b303b4fa3e866f7f8b5d6bd30b6422d26c0cf39b7b7260e7146a5040b0d3",
-    "57a08adbf9fdbed6402b2e67a7e6c7ed41bad163a7ea4499664c4d1effcf9734",
-    "88080fcfd00d73bdebcc74247b3ec0958d8a8de838edcae210c41dc122103095",
-    "d033cd8c6a0838378f28323c05fb6206d5f517ebc0d7c5b76b7fd968f988dfa5",
-    "591e8c12bdab749a8665e84b940748f1097d0ec3d892bd104559df57fa99e430",
-    "9f109cf7a74eb94a24caca1ee2e64fa8d2024dea5a8732117af966a030c1f0f6",
-    "bca097535d38dc729eed6e59b09bc350c85c67ab0878b09cb140a5e8a0c2f7d5",
-    "7292414541e1872beb294c4708b3ea9eb0b5e6e58f9541fbcda04fc49bcadb8b",
-    "39f40c6cb8b818a97d13090e18c14bff7e58fe5f86ea8e83781f911cd77e2b0e",
-    "66712a818a209af5f73435b63efdf0e7efbf79ed9a39de04488f700eccbb4791",
-    "f23021efe582ec11bdb6fb70b077d76632fa2113b6ead0bf57da72c7e04529e9",
-    "a6b33d3af2021b5bcef33549578d4da44869716265393c48e74bc2405bf4cd16",
-    "5d90d9f4f65a778994600875de36dfe26a535df098c6e85713868e4087d6a545",
-    "42087a9ac74a3551d62de1926ea1481ee0d137df3de6f07bbc92c507dd0af003",
-    "91731a707cdc5cf608a4fcaebd3dfc44b493b6b85e51a5a113f919754d9d06c7",
-    "241547b424ab85a64476d587b871d33be65657160cbadb14a686d4ef5523b152",
-    "511149642dd0f080a3ea19db24e255a62246e40a534fd8993569ed61b095515f",
     "8ddfc6c494919c8127feb102c2214e599cc527832e912def9b99e53d73acd5ae",
-    "94c5f4cb7e6a3813eb8c329fc3cd1a5bfacab11ea75e78ac3b8d12e58885193c",
-    "d164da5ccd340cb7f8d2b602e52b21d90239d91c744ea0798ccbe1302831891e",
-    "4b5ca318dc69561b7db3bf9282676317c104f72ca65dd1b22761bcb131787adf",
-    "8fa8bc18b0ec082466c68d714048a983dba900c20a2b87b620d102fbe81959bf",
-    "1c2356e2aa09fa2ac556924a3e258288a9a799997ab1d88698b94a6320da8340",
-    "eb8b372fb074edd7fda0ee79e23a6bf255afd93d285d2a6c89a598739e5326ad",
-    "0113562eae48ee38e617de1d09469afbd1d8dae57d95b92e1a1818a77bc55d60",
-    "cccba07ed6e024f4500469d01891182896a739a8b18add06fc6de1a276aaecaa",
-    "91d71d4435de1e2ba6a373c57513ce530bafc9fa1ba180d2ae9461bb489e2bcd",
-    "d20e4ba58112c935540f2147da1b4132b7499d5797aed8c360a714527b19e1f2",
-    "0591edc21edec876cdefbf3c4c67ca2790533e8e2d25bb9e98c127881760ee6e",
-    "13e8cef4787561056a19787d76d038307bf210ea5142b27a8fc98d77e7004ba9",
-    "61566de96d4c0e2248187e5af217b581758f095082a4ce2f3f76651536bc3eb4",
-    "5f2e4d69519b88edafd3fd4f9c517d2745450ea896972e4dda3784dbfba2b6a8",
+    "bca097535d38dc729eed6e59b09bc350c85c67ab0878b09cb140a5e8a0c2f7d5",
     "92e0cb30cdc205466e555079b641e82beee912fe679e6d8886aaf2456e1b4ab2",
-    "7b4cc2760b3399e4ac2b9f48391903e11b3c2d20415245a266dacc8523f44873",
-    "0842d1603ff4a6dc7c53923bb869a2c98631417a07bcb09186f44491cb845791",
-    "fdbdbea3d94eaadec2d340b0e79ec68cfb3465bc8e5b1019fc1ed1bb85ffb105",
-    "dd9a9b4f972405afc51078bd8d87d367478e549a19608de909fcf662dc28a22a",
-    "656fc9f77d950c6d0bc1045706db52f011fe3802a56c38fa0b17d6b2f86937a2",
-    "faa5cbbb601177ae8204b69ed7828b4983bcbadb41290ec320618c0994b8f588",
-    "59a63d717d3967a602755beddd031c4363d933001d66cb0d59708a14318dfe05",
-    "953cae923371fa86ab16ff10ae0cdd14522b4f97b1df59e0bbba5cb756a793f0",
-    "abeb92632324ac150d4d64a2c9a2f2b1dae2b9cbd57b57534d6b24b1eafc8c4f",
-    "ed1c527e5e3b9c2f776438b111ef158b61a7d17d39eb5f2b79775e62c3a1600f",
-    "cd535b120b466d58071ee5a1ee460ef92dfa904195c09f999050eef5d4b7790f",
-    "40520248aaa64f4a1abd6b3c10901ac478f4bcaa6a76f69708761616d0d23ad5",
-    "601c837264985109a9a6aeaeca7e5f1c0ff58a3e42f894e4fd7f86fc3efcd279",
-    "27daa56ed2aea71bc8187c076ab77dff6abac369315963cc1d44779fab608478"
+    "66c557287b97690aabac1ff5a6ee35ef907d5924ff46bfdda031f54653e9309e",
+    "cccba07ed6e024f4500469d01891182896a739a8b18add06fc6de1a276aaecaa",
+    "0fe4457622a26d0658a42720ca39e6e84e0bf683c241b584b1d73f769d6a86e4",
+    "91731a707cdc5cf608a4fcaebd3dfc44b493b6b85e51a5a113f919754d9d06c7",
+    "d6ed73c5772be4aaded4e2aa81bb617ff2c601a0780ba8118003d07c12b7e904",
+    "511149642dd0f080a3ea19db24e255a62246e40a534fd8993569ed61b095515f",
+    "591e8c12bdab749a8665e84b940748f1097d0ec3d892bd104559df57fa99e430",
+    "9e8f09c42c8cc9e6f519aaa75cbf77fc0cb1af93b4f415a09a6a963cdfbc6d6a",
+    "1843d230520e16a04cc3ff787c5c6e405dd13c3a8b2b3760f49412c20cb033f6",
+    "57a08adbf9fdbed6402b2e67a7e6c7ed41bad163a7ea4499664c4d1effcf9734",
+    "c4169191a5f93205b80c091d20011db718cf7e95dc016688a0ec67aa6a56e793",
+    "39368120937aad6607f16660af62088774383afdb3cd777ca27627074d3656ef",
+    "eefa4cfccf56233fb98a4b7a6e43fcbbe1c42c045189ad88d2b40a3380da0554",
+    "4135c46fb38b0036e4bce60720710050a618e72642c4414eba219c4b62fa6ebc",
+    "249ad7302e9a71b33f757774293a1dc71630106b46346d221f80d361a7ab6eef",
+    "6ea67b1edc5682cc535f716d0c12d9a1c3bf46f3a2c61b43846ee5d699e86aaa",
+    "d6b39d9ce9a347d531486878e25b25784fba78b1052d707a3eb6c501866e61fa",
+    "74bb7305f330cb4dbb5299351e510f0542ba373bcf2b4b003f554e980c6682aa",
+    "1d1750ffee22e5217b97f4311f35da409f4dfaa46a3717040e8eeb216ce1c764",
+    "7e7e3ee89a2b19dc4ca990e33108b375c3962dfc17c2f73c978736312831aeeb",
+    "c17d2970c507611ddc62b0e592038f4de66608afe7bc9c01f9d87aacd7a8bdb9",
+    "63995a8b0e2a3458703dd588eb2c45a428eb5faf2130497bbf8364a2ee5c78ea",
+    "82bedbb7bd17c873b7cf6fba7490a4aea3379bee9d60309c2fc4a48331fd11c3",
+    "d05fe2bc9f4e1b334781d4c3396d9e912b76862fccf30d3c698c64396d9a848b"
   ],
-  "collection_failure": null,
+  "collection_failure": "d05fe2bc9f4e1b334781d4c3396d9e912b76862fccf30d3c698c64396d9a848b",
   "source_checks": {
-    "Microsoft 365": "2026-12-07T18:45:12.060153+00:00",
-    "Azure": "2026-12-07T18:45:12.196907+00:00",
-    "Google Workspace": "2026-12-07T18:45:12.265240+00:00",
-    "Google Cloud": "2026-12-07T18:45:12.361746+00:00",
-    "AWS": "2026-12-07T18:45:12.647320+00:00",
-    "Cloudflare": "2026-12-07T18:55:12.026737+00:00",
-    "GitHub": "2026-12-07T18:45:13.317104+00:00",
-    "OpenAI": "2026-12-07T18:45:13.571640+00:00",
-    "Slack": "2026-12-07T18:45:13.630159+00:00",
+    "Microsoft 365": "2026-12-07T19:00:24.212823+00:00",
+    "Azure": "2026-12-07T19:00:24.323646+00:00",
+    "Google Workspace": "2026-12-07T19:00:24.391481+00:00",
+    "Google Cloud": "2026-12-07T19:00:24.468856+00:00",
+    "AWS": "2026-12-07T19:00:24.489186+00:00",
+    "Cloudflare": "2026-12-07T19:00:24.729725+00:00",
+    "GitHub": "2026-12-07T19:00:39.668074+00:00",
+    "OpenAI": "2026-12-07T19:00:39.883938+00:00",
+    "Slack": "2026-12-07T19:00:39.965080+00:00",
     "Zoom": "2026-12-07T18:45:14.304087+00:00"
   },
   "full_checked_at": "2026-12-07T18:45:11.946978+00:00",
   "korea_only": true,
   "dashboard": {
     "message_id": 25,
-    "signature": "75ae6f9b4f73f67f213a221b0508f696685d2a7c6ac4cef5e5c61e9489ccb287"
+    "signature": "e8a5c294ccc67499845d56e30ac4e9be507a54aebf3c81266d8458842cfd249d"
   }
 }
