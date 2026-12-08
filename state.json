@@ -1,19 +1,19 @@
 {
   "initialized": true,
-  "checked_at": "2026-12-08T13:15:15.176438+00:00",
+  "checked_at": "2026-12-08T13:30:14.763563+00:00",
   "active": {
     "Microsoft 365:m365:eacd93ef535d24a994019412": {
-      "signature": "b172c3ae87ff9a65cca3bf8340ae9bf27c76040f1d0591f583c3eb04cefbecb5",
+      "signature": "c807cb9d2b83b3f5264202f38e7bcc3be2b93fe5bac38349e7da19fc949108a6",
       "incident": {
         "id": "m365:eacd93ef535d24a994019412",
         "name": "Microsoft Admin Center",
         "status": "investigating",
         "impact": "unknown",
-        "updated_at": "2026-12-08T13:15:00+00:00",
+        "updated_at": "2026-12-08T13:30:00+00:00",
         "url": "https://status.cloud.microsoft/",
         "body": "<div>This site is updated when service issues are preventing tenant administrators from accessing Service health in the Microsoft 365 admin center. Alternatively, customers can reference&nbsp;<a target=\"_blank\" href=\"https://www.twitter.com/MSFT365Status\">https://www.twitter.com/MSFT365Status</a>&nbsp;for additional insights into widespread, active incidents.</div>",
         "source_status": "Available",
-        "published_at": "Tue, 08 Dec 2026 13:15:00 Z",
+        "published_at": "Tue, 08 Dec 2026 13:30:00 Z",
         "first_observed_at": "2026-11-13T00:57:06.252189+00:00",
         "first_observed_basis": "repository state 3ac7fcc023fcef200173f21136ed457559b94d32; observed, not official incident start",
         "severity_assessment": {
@@ -194,13 +194,13 @@
       }
     },
     "Cloudflare:component:xjfk3l4dykrs": {
-      "signature": "294db8eef88c703a5b41b34a86d0937854054a8a8e644ac12cef0c5b143c76ef",
+      "signature": "ede7e8bf8b9b673aae8ddc1d53dfb45925932c86936a16f30a094199288e4237",
       "incident": {
         "id": "component:xjfk3l4dykrs",
         "name": "Ahmedabad, India - (AMD) status",
         "status": "partial_outage",
         "impact": "partial_outage",
-        "updated_at": "2026-12-08T05:20:57.959Z",
+        "updated_at": "2026-12-08T13:29:36.380Z",
         "url": "https://www.cloudflarestatus.com/",
         "body": "",
         "first_observed_at": "2026-12-08T05:15:12.664018+00:00",
@@ -220,13 +220,13 @@
       }
     },
     "Cloudflare:component:fs7l9rdk9kq5": {
-      "signature": "e3d046805954b9740cfe82ee90d7629601d6b4fb41d418e5128a201e1e15fd21",
+      "signature": "1e937a76007b0aa9d7e081304b6e24571712c2acc0ac2ce6988738fbb3879158",
       "incident": {
         "id": "component:fs7l9rdk9kq5",
         "name": "Albuquerque, United States - (ABQ) status",
         "status": "partial_outage",
         "impact": "partial_outage",
-        "updated_at": "2026-12-08T05:21:28.346Z",
+        "updated_at": "2026-12-08T13:29:36.380Z",
         "url": "https://www.cloudflarestatus.com/",
         "body": "",
         "first_observed_at": "2026-12-08T04:00:15.676768+00:00",
@@ -246,13 +246,13 @@
       }
     },
     "Cloudflare:component:2htqrtyxmmtr": {
-      "signature": "dd64708e95a741173dce78de4ce41a6c55f33df80107a52955a1fd7af678ea39",
+      "signature": "1f9f09428547b5ab6b03507f259d86796a8719fd27e5e477795d2896cba04865",
       "incident": {
         "id": "component:2htqrtyxmmtr",
         "name": "Arica, Chile - (ARI) status",
         "status": "partial_outage",
         "impact": "partial_outage",
-        "updated_at": "2026-12-08T13:04:06.353Z",
+        "updated_at": "2026-12-08T13:29:36.380Z",
         "url": "https://www.cloudflarestatus.com/",
         "body": "",
         "first_observed_at": "2026-12-08T13:15:14.010704+00:00",
@@ -272,42 +272,16 @@
       }
     },
     "Cloudflare:component:5nlf038vr3n8": {
-      "signature": "57f9d455f24ed79e3c89648814d6002c1de712ed70398f2bbb8ca3072022be09",
+      "signature": "b4cc83c450dbb6f4b4d509295337ab9bcb5300859d4cdd5fc52a4a4b05a2e0a4",
       "incident": {
         "id": "component:5nlf038vr3n8",
         "name": "Almaty, Kazakhstan - (ALA) status",
         "status": "under_maintenance",
         "impact": "under_maintenance",
-        "updated_at": "2026-12-08T06:52:57.961Z",
+        "updated_at": "2026-12-08T13:29:36.380Z",
         "url": "https://www.cloudflarestatus.com/",
         "body": "",
         "first_observed_at": "2026-12-08T07:00:12.979842+00:00",
-        "first_observed_basis": "monitor observation",
-        "severity_assessment": {
-          "rank": 4,
-          "icon": "🔵",
-          "label": "점검",
-          "basis": "공식 점검 상태",
-          "source": "vendor"
-        }
-      },
-      "service": "Cloudflare",
-      "korea_impact": {
-        "confirmed": false,
-        "basis": "한국으로 특정되지 않은 지역 구성요소"
-      }
-    },
-    "Cloudflare:component:gxjcfyf5pht1": {
-      "signature": "b02d37a168948790ac7152d1be707635f8c7ac380498c9dd4aeab44807e49b7c",
-      "incident": {
-        "id": "component:gxjcfyf5pht1",
-        "name": "Baghdad, Iraq - (BGW) status",
-        "status": "under_maintenance",
-        "impact": "under_maintenance",
-        "updated_at": "2026-12-08T12:57:36.332Z",
-        "url": "https://www.cloudflarestatus.com/",
-        "body": "",
-        "first_observed_at": "2026-12-08T13:00:14.360118+00:00",
         "first_observed_basis": "monitor observation",
         "severity_assessment": {
           "rank": 4,
@@ -350,13 +324,13 @@
       }
     },
     "Cloudflare:component:hrvrnvqmb4px": {
-      "signature": "a618db6e9fa6f3fdfa6d86c4dbab52819eec1098e2a3d923193da6928182eed9",
+      "signature": "07046ba0f4602f3a65a212a94eb73953671bd6cc7208069e4ce45c4e5dd4269c",
       "incident": {
         "id": "component:hrvrnvqmb4px",
         "name": "Canberra, Australia - (CBR) status",
         "status": "partial_outage",
         "impact": "partial_outage",
-        "updated_at": "2026-12-08T05:21:28.346Z",
+        "updated_at": "2026-12-08T13:29:36.380Z",
         "url": "https://www.cloudflarestatus.com/",
         "body": "",
         "first_observed_at": "2026-12-08T05:00:14.880149+00:00",
@@ -428,13 +402,13 @@
       }
     },
     "Cloudflare:component:5r6d2zthcqm4": {
-      "signature": "917e67ceec135685741ad239fdd4ba6ad8ed2d20e7cefbc7740466966d5a1232",
+      "signature": "683a7ee132ea127ce2e1ad4c082beb25803e3c4ddb3d32f84c52ccb3b8be8ed2",
       "incident": {
         "id": "component:5r6d2zthcqm4",
         "name": "Hagatna, Guam - (GUM) status",
         "status": "partial_outage",
         "impact": "partial_outage",
-        "updated_at": "2026-12-08T05:21:57.644Z",
+        "updated_at": "2026-12-08T13:29:36.380Z",
         "url": "https://www.cloudflarestatus.com/",
         "body": "",
         "first_observed_at": "2026-12-08T05:00:14.880422+00:00",
@@ -454,13 +428,13 @@
       }
     },
     "Cloudflare:component:cscgtg7yfz1b": {
-      "signature": "457dd5441147168c394d911b76af6eb2c6113e3743aba4e4429c9bd2ff58ddfc",
+      "signature": "272f143928c43e5a5c04e203ec60292357930f5a49829d9cb781658f13cfa8d2",
       "incident": {
         "id": "component:cscgtg7yfz1b",
         "name": "Dar es Salaam, Tanzania - (DAR) status",
         "status": "under_maintenance",
         "impact": "under_maintenance",
-        "updated_at": "2026-12-08T05:20:57.959Z",
+        "updated_at": "2026-12-08T13:29:36.380Z",
         "url": "https://www.cloudflarestatus.com/",
         "body": "",
         "first_observed_at": "2026-12-08T05:00:14.880495+00:00",
@@ -480,13 +454,13 @@
       }
     },
     "Cloudflare:component:1zdfwmzjqqtf": {
-      "signature": "28032a4355db26d383b3cad638f5dc7a20d692af36fc9e807123d60d7c085799",
+      "signature": "7790466840a8896499d8daf97b1bbf7ade0104f5b8f450dbcef000bc250cb0a9",
       "incident": {
         "id": "component:1zdfwmzjqqtf",
         "name": "Erbil, Iraq - (EBL) status",
         "status": "under_maintenance",
         "impact": "under_maintenance",
-        "updated_at": "2026-12-08T05:20:57.959Z",
+        "updated_at": "2026-12-08T13:29:36.380Z",
         "url": "https://www.cloudflarestatus.com/",
         "body": "",
         "first_observed_at": "2026-12-08T05:00:14.880540+00:00",
@@ -506,13 +480,13 @@
       }
     },
     "Cloudflare:component:fvqfrchfl8yc": {
-      "signature": "171a8d8561fc31d7506ccf2489649ada2fdf9580b387f9ee15163eaf0022644d",
+      "signature": "30a7592421cae8338b6d4df8cb71faef32cc21cb472020f5b980408d95936b0a",
       "incident": {
         "id": "component:fvqfrchfl8yc",
         "name": "Sydney, Australia - (SYD) status",
         "status": "under_maintenance",
         "impact": "under_maintenance",
-        "updated_at": "2026-12-08T12:38:36.565Z",
+        "updated_at": "2026-12-08T13:29:36.380Z",
         "url": "https://www.cloudflarestatus.com/",
         "body": "",
         "first_observed_at": "2026-12-08T05:00:14.880579+00:00",
@@ -532,13 +506,13 @@
       }
     },
     "Cloudflare:component:47440brmvtq2": {
-      "signature": "47afff93127e141075b8a73e2b2ee9902934d63089cb8f2a71c2cc7b10b854fe",
+      "signature": "3ea8c88cfc4de72ca26a0c9b100e291f7b14fc3d3709c8ac22317466e978feae",
       "incident": {
         "id": "component:47440brmvtq2",
         "name": "Gaborone, Botswana - (GBE) status",
         "status": "under_maintenance",
         "impact": "under_maintenance",
-        "updated_at": "2026-12-08T12:38:36.565Z",
+        "updated_at": "2026-12-08T13:29:36.380Z",
         "url": "https://www.cloudflarestatus.com/",
         "body": "",
         "first_observed_at": "2026-12-08T05:00:14.880618+00:00",
@@ -558,13 +532,13 @@
       }
     },
     "Cloudflare:component:d9znrq17k6ny": {
-      "signature": "88b8d50985ecd9f25c36c5be09ad7d4d62a2c98c0960b292cefbfcfabf42dc3f",
+      "signature": "ca2e2196b3b45403139a4d9240abd547e059e1d88fd26c15e8daafe413a11823",
       "incident": {
         "id": "component:d9znrq17k6ny",
         "name": "Chennai, India - (MAA) status",
         "status": "under_maintenance",
         "impact": "under_maintenance",
-        "updated_at": "2026-12-08T13:04:06.353Z",
+        "updated_at": "2026-12-08T13:29:36.380Z",
         "url": "https://www.cloudflarestatus.com/",
         "body": "",
         "first_observed_at": "2026-12-08T05:00:14.880658+00:00",
@@ -584,13 +558,13 @@
       }
     },
     "Cloudflare:component:652rf3j94nfv": {
-      "signature": "2b530839670a103734ff8f78114990ad422dfd38f549f686b7d494c69f91c9f5",
+      "signature": "a8da05997d580b24e488dc6e4c319116598568233e5905a9b313a2be53e0e019",
       "incident": {
         "id": "component:652rf3j94nfv",
         "name": "Jeddah, Saudi Arabia - (JED) status",
         "status": "under_maintenance",
         "impact": "under_maintenance",
-        "updated_at": "2026-12-08T05:20:57.959Z",
+        "updated_at": "2026-12-08T13:29:36.380Z",
         "url": "https://www.cloudflarestatus.com/",
         "body": "",
         "first_observed_at": "2026-12-08T05:00:14.880772+00:00",
@@ -636,13 +610,13 @@
       }
     },
     "Cloudflare:component:1xnjfx08wn5v": {
-      "signature": "e9114dcf24208f02e262b409d3265b58028f2598f0a16db658c25a1bdc1ed7cd",
+      "signature": "459ad30e7804e295fccec623730dfe47e37994441bf7515c37b41d18d45a6ac4",
       "incident": {
         "id": "component:1xnjfx08wn5v",
         "name": "Córdoba, Argentina - (COR) status",
         "status": "partial_outage",
         "impact": "partial_outage",
-        "updated_at": "2026-12-08T13:04:06.353Z",
+        "updated_at": "2026-12-08T13:29:36.380Z",
         "url": "https://www.cloudflarestatus.com/",
         "body": "",
         "first_observed_at": "2026-12-08T05:00:14.880894+00:00",
@@ -662,13 +636,13 @@
       }
     },
     "Cloudflare:component:rbnhbzgld936": {
-      "signature": "84b176476591806ef8712268ddf85168f15b3c33e07bcf43b8e39518ef7793d8",
+      "signature": "1575f7f9f0d4fbaa9432bd41a8239b589f200ea59f5dad23391871edc321f47a",
       "incident": {
         "id": "component:rbnhbzgld936",
         "name": "Frankfurt, Germany - (FRA) status",
         "status": "under_maintenance",
         "impact": "under_maintenance",
-        "updated_at": "2026-12-08T09:27:36.311Z",
+        "updated_at": "2026-12-08T13:29:36.380Z",
         "url": "https://www.cloudflarestatus.com/",
         "body": "",
         "first_observed_at": "2026-12-08T09:30:12.388604+00:00",
@@ -714,13 +688,13 @@
       }
     },
     "Cloudflare:component:fs644clrg00l": {
-      "signature": "0eaf4b9957bc75507ba8dbf3526fc3ca73e4ac8df9e07661b85618f681327de4",
+      "signature": "20aa35d501b823864fafcfc1655f46b2ae8c4417d00a22a5ac3a6287936915aa",
       "incident": {
         "id": "component:fs644clrg00l",
         "name": "Luanda, Angola - (LAD) status",
         "status": "under_maintenance",
         "impact": "under_maintenance",
-        "updated_at": "2026-12-08T13:02:06.836Z",
+        "updated_at": "2026-12-08T13:29:36.380Z",
         "url": "https://www.cloudflarestatus.com/",
         "body": "",
         "first_observed_at": "2026-12-08T13:15:14.011600+00:00",
@@ -766,13 +740,13 @@
       }
     },
     "Cloudflare:component:ljllh1921z0m": {
-      "signature": "1a303ef45e9044f7e94272659dff267821d60d91469342f42a5928162682fb51",
+      "signature": "488a7f757c0742d5a5a9918f6c6884b42c3b73372fd28c49d9e5dc3da9f53980",
       "incident": {
         "id": "component:ljllh1921z0m",
         "name": "Nairobi, Kenya - (NBO) status",
         "status": "under_maintenance",
         "impact": "under_maintenance",
-        "updated_at": "2026-12-08T11:04:27.960Z",
+        "updated_at": "2026-12-08T13:29:36.380Z",
         "url": "https://www.cloudflarestatus.com/",
         "body": "",
         "first_observed_at": "2026-12-08T11:15:11.708260+00:00",
@@ -844,13 +818,13 @@
       }
     },
     "Cloudflare:component:srz7zhpwynys": {
-      "signature": "ee6202bfb75e11d3faffc78729a74a91a820d03c7d505ee298c996a6b984e008",
+      "signature": "61ceb050f31a249070a975f4cacdb1a43441033835ef876f4a4a4417be3299a4",
       "incident": {
         "id": "component:srz7zhpwynys",
         "name": "Guatemala City, Guatemala - (GUA) status",
         "status": "under_maintenance",
         "impact": "under_maintenance",
-        "updated_at": "2026-12-08T12:36:06.439Z",
+        "updated_at": "2026-12-08T13:29:36.380Z",
         "url": "https://www.cloudflarestatus.com/",
         "body": "",
         "first_observed_at": "2026-12-08T05:00:14.881318+00:00",
@@ -1078,13 +1052,13 @@
       }
     },
     "Cloudflare:component:qrvlk1ck1dv2": {
-      "signature": "99f025f8d829be054e8e9dd6f8776c47151d463710ff9dcb8591884ffdf3e6e7",
+      "signature": "84f90777af3b896fc7ecf939acab73468b284b873ba80715b8b2244ff2d0bf13",
       "incident": {
         "id": "component:qrvlk1ck1dv2",
         "name": "Kinshasa, Congo - Kinshasa - (FIH) status",
         "status": "partial_outage",
         "impact": "partial_outage",
-        "updated_at": "2026-12-08T13:04:06.353Z",
+        "updated_at": "2026-12-08T13:29:36.380Z",
         "url": "https://www.cloudflarestatus.com/",
         "body": "",
         "first_observed_at": "2026-12-08T05:15:12.665001+00:00",
@@ -1104,13 +1078,13 @@
       }
     },
     "Cloudflare:component:xbcr6hhsj55p": {
-      "signature": "8274fa0ec4603b393c19e3719690791c4e005a7456952616176be3b6551774ba",
+      "signature": "b4cda4e3a9c4afc0001e420575119e0e233207df181cc85e51aee3acd1535451",
       "incident": {
         "id": "component:xbcr6hhsj55p",
         "name": "Hyderabad, India - (HYD) status",
         "status": "under_maintenance",
         "impact": "under_maintenance",
-        "updated_at": "2026-12-08T12:44:06.432Z",
+        "updated_at": "2026-12-08T13:29:36.380Z",
         "url": "https://www.cloudflarestatus.com/",
         "body": "",
         "first_observed_at": "2026-12-08T05:00:14.881995+00:00",
@@ -1130,13 +1104,13 @@
       }
     },
     "Cloudflare:component:qwrpqdwqxy7r": {
-      "signature": "63234cf31ba908d4900d3818aaa627f868d76073c303abdbdc9cac7afac5fe0c",
+      "signature": "80fe863e30132008766e4154ab1067a7c59d76e2c8ef08f9f88d998bf14d3544",
       "incident": {
         "id": "component:qwrpqdwqxy7r",
         "name": "Madrid, Spain - (MAD) status",
         "status": "under_maintenance",
         "impact": "under_maintenance",
-        "updated_at": "2026-12-08T05:21:28.346Z",
+        "updated_at": "2026-12-08T13:29:36.380Z",
         "url": "https://www.cloudflarestatus.com/",
         "body": "",
         "first_observed_at": "2026-12-08T05:00:14.882074+00:00",
@@ -1207,14 +1181,40 @@
         "basis": "한국으로 특정되지 않은 지역 구성요소"
       }
     },
+    "Cloudflare:component:3bkfn92yb194": {
+      "signature": "62de826512c861426c8b718c95c92ae87f4f1591e7e2d0ab463c1b908eeebde4",
+      "incident": {
+        "id": "component:3bkfn92yb194",
+        "name": "Paramaribo, Suriname - (PBM) status",
+        "status": "partial_outage",
+        "impact": "partial_outage",
+        "updated_at": "2026-12-08T13:29:36.380Z",
+        "url": "https://www.cloudflarestatus.com/",
+        "body": "",
+        "first_observed_at": "2026-12-08T13:30:12.177420+00:00",
+        "first_observed_basis": "monitor observation",
+        "severity_assessment": {
+          "rank": 1,
+          "icon": "🟠",
+          "label": "주요",
+          "basis": "공식 주요 영향·일부 장애",
+          "source": "vendor"
+        }
+      },
+      "service": "Cloudflare",
+      "korea_impact": {
+        "confirmed": false,
+        "basis": "한국으로 특정되지 않은 지역 구성요소"
+      }
+    },
     "Cloudflare:component:qymxbydgwhcn": {
-      "signature": "4fa584a39c998a80d891cbbef7de5abcf7cfa7f80ade61dc29e9d333a25c93e6",
+      "signature": "8b279cb1a111c7fbae261c33eb0309fda69bbafa7ba57f00c4cd3d8525deb5ef",
       "incident": {
         "id": "component:qymxbydgwhcn",
         "name": "Johor Bahru, Malaysia - (JHB) status",
         "status": "partial_outage",
         "impact": "partial_outage",
-        "updated_at": "2026-12-08T05:18:27.950Z",
+        "updated_at": "2026-12-08T13:29:36.380Z",
         "url": "https://www.cloudflarestatus.com/",
         "body": "",
         "first_observed_at": "2026-12-08T04:00:15.678711+00:00",
@@ -1234,13 +1234,13 @@
       }
     },
     "Cloudflare:component:r66zh17lxd91": {
-      "signature": "e1cded60f9ac2fe0ffcef39eb346b6f4f801030e42cdacbfac0b62edf5c61bfa",
+      "signature": "4788392d709215efbc01c0f2ac9d60461bc533e45979df24af839ebc59c888e3",
       "incident": {
         "id": "component:r66zh17lxd91",
         "name": "Quito, Ecuador - (UIO) status",
         "status": "under_maintenance",
         "impact": "under_maintenance",
-        "updated_at": "2026-12-08T05:21:28.346Z",
+        "updated_at": "2026-12-08T13:29:36.380Z",
         "url": "https://www.cloudflarestatus.com/",
         "body": "",
         "first_observed_at": "2026-12-08T05:15:12.665126+00:00",
@@ -1286,13 +1286,13 @@
       }
     },
     "Cloudflare:component:gqhgn4jwr94s": {
-      "signature": "72c6465efbd25ae6b1ccbec568efb856396c250848b8abbadf455cc44d3eb0e7",
+      "signature": "6adf4e7bb19f844e08d2b0685c7bb9b68550f06d9d4fa4396a7c741f5d903aad",
       "incident": {
         "id": "component:gqhgn4jwr94s",
         "name": "Recife, Brazil - (REC) status",
         "status": "under_maintenance",
         "impact": "under_maintenance",
-        "updated_at": "2026-12-08T13:07:36.304Z",
+        "updated_at": "2026-12-08T13:29:36.380Z",
         "url": "https://www.cloudflarestatus.com/",
         "body": "",
         "first_observed_at": "2026-12-08T05:00:14.882529+00:00",
@@ -1312,13 +1312,13 @@
       }
     },
     "Cloudflare:component:yd8dc8tlrzxr": {
-      "signature": "252fa4b5c0a64deb2c61c82826e74b7faae68916731a7bf2bdba63fb2ba496a3",
+      "signature": "07db72072df5e797444c441cbe366fd26d7c74880f670252be040c9e681bbcbf",
       "incident": {
         "id": "component:yd8dc8tlrzxr",
         "name": "Norfolk, United States - (ORF) status",
         "status": "partial_outage",
         "impact": "partial_outage",
-        "updated_at": "2026-12-08T05:21:28.346Z",
+        "updated_at": "2026-12-08T13:29:36.380Z",
         "url": "https://www.cloudflarestatus.com/",
         "body": "",
         "first_observed_at": "2026-12-08T05:00:14.882612+00:00",
@@ -1338,13 +1338,13 @@
       }
     },
     "Cloudflare:component:mslkxsqftrnn": {
-      "signature": "0d11d4a66d0cbd681508229ae6ad0d43241ccbae8d51b3f5c9a236c0cf68d886",
+      "signature": "4da529b4ea18398f169595ae9194399bd260b7a1f5ac183209e14bfb76ec01a9",
       "incident": {
         "id": "component:mslkxsqftrnn",
         "name": "Kolkata, India - (CCU) status",
         "status": "under_maintenance",
         "impact": "under_maintenance",
-        "updated_at": "2026-12-08T12:38:36.565Z",
+        "updated_at": "2026-12-08T13:29:36.380Z",
         "url": "https://www.cloudflarestatus.com/",
         "body": "",
         "first_observed_at": "2026-12-08T05:00:14.882760+00:00",
@@ -1364,13 +1364,13 @@
       }
     },
     "Cloudflare:component:hr78s04g1r5b": {
-      "signature": "688a04ca55519e539419f76e7399cf6c66fba3b43191bc77c71ce01359140ab0",
+      "signature": "63e4455bd8759a571a4f045686eb9eff7761d88d272b733048fcb18c7b6ca787",
       "incident": {
         "id": "component:hr78s04g1r5b",
         "name": "Kuala Lumpur, Malaysia - (KUL) status",
         "status": "under_maintenance",
         "impact": "under_maintenance",
-        "updated_at": "2026-12-08T13:02:06.836Z",
+        "updated_at": "2026-12-08T13:29:36.380Z",
         "url": "https://www.cloudflarestatus.com/",
         "body": "",
         "first_observed_at": "2026-12-08T13:15:14.013025+00:00",
@@ -1416,13 +1416,13 @@
       }
     },
     "Cloudflare:component:my0mk23lnk01": {
-      "signature": "ad729e01ca1e75dff5b1dc953a5a2c1cd289f3cd400baa22913cf8c763c61a82",
+      "signature": "27163b8dd9f092e1f387d895084ccb82501cb952eb53ffa776cc6752da41e45c",
       "incident": {
         "id": "component:my0mk23lnk01",
         "name": "São José dos Campos, Brazil - (SJK) status",
         "status": "partial_outage",
         "impact": "partial_outage",
-        "updated_at": "2026-12-08T12:38:36.565Z",
+        "updated_at": "2026-12-08T13:29:36.380Z",
         "url": "https://www.cloudflarestatus.com/",
         "body": "",
         "first_observed_at": "2026-12-08T05:15:12.665308+00:00",
@@ -1442,13 +1442,13 @@
       }
     },
     "Cloudflare:component:cgpftq0mp2h5": {
-      "signature": "e8e7dd007b4cc4c1c3b3dcb8b8fcd79cb52cfc26d7a4c70a4568c981e942a54e",
+      "signature": "32cc162fffcad1bf9f6006602b24eb17d9f617228d46d1b47d6c575d70fd9428",
       "incident": {
         "id": "component:cgpftq0mp2h5",
         "name": "Richmond, United States - (RIC) status",
         "status": "partial_outage",
         "impact": "partial_outage",
-        "updated_at": "2026-12-08T13:04:06.353Z",
+        "updated_at": "2026-12-08T13:29:36.380Z",
         "url": "https://www.cloudflarestatus.com/",
         "body": "",
         "first_observed_at": "2026-12-08T13:15:14.013220+00:00",
@@ -1468,13 +1468,13 @@
       }
     },
     "Cloudflare:component:f72vw9sb48bb": {
-      "signature": "f2aaa1996b63391e316e8575c9891ae634b2abe0ce8ba22abfd04de99a351b37",
+      "signature": "9a496ccd20873f2f56dc721728eb726764be1d27c8a457ff78efc9017cff473d",
       "incident": {
         "id": "component:f72vw9sb48bb",
         "name": "Lilongwe, Malawi - (LLW) status",
         "status": "partial_outage",
         "impact": "partial_outage",
-        "updated_at": "2026-12-08T12:36:06.439Z",
+        "updated_at": "2026-12-08T13:29:36.380Z",
         "url": "https://www.cloudflarestatus.com/",
         "body": "",
         "first_observed_at": "2026-12-08T05:00:14.883300+00:00",
@@ -1520,13 +1520,13 @@
       }
     },
     "Cloudflare:component:t3d07wlg67nl": {
-      "signature": "d0e37805dddbc808c02d3c8cce18ecd06be4bfb1abb74cedba67b6c468350e25",
+      "signature": "677eede22d3ca89c16b17e05184a3f24d63b0ed9e51689dc81dd92da2c4fbeec",
       "incident": {
         "id": "component:t3d07wlg67nl",
         "name": "Mumbai, India - (BOM) status",
         "status": "under_maintenance",
         "impact": "under_maintenance",
-        "updated_at": "2026-12-08T05:20:57.959Z",
+        "updated_at": "2026-12-08T13:29:36.380Z",
         "url": "https://www.cloudflarestatus.com/",
         "body": "",
         "first_observed_at": "2026-12-08T05:15:12.665487+00:00",
@@ -1546,13 +1546,13 @@
       }
     },
     "Cloudflare:component:tlx13trgxf74": {
-      "signature": "a413fa6ea2856c76762d0dfb83f425f23c6cbcc8bf985563e6fa14fba2b852ab",
+      "signature": "e8bc598687ad4f04aa3affd9a5542832bc08c88fc72daff00417f553c7a468b4",
       "incident": {
         "id": "component:tlx13trgxf74",
         "name": "Nagpur, India - (NAG) status",
         "status": "partial_outage",
         "impact": "partial_outage",
-        "updated_at": "2026-12-08T05:21:28.346Z",
+        "updated_at": "2026-12-08T13:29:36.380Z",
         "url": "https://www.cloudflarestatus.com/",
         "body": "",
         "first_observed_at": "2026-12-08T05:00:14.883743+00:00",
@@ -1572,13 +1572,13 @@
       }
     },
     "Cloudflare:component:msyl69slj4cy": {
-      "signature": "b04b2693edc70d0a54ae5beb2df8c243cd2550784ba6ff6253613e0157819971",
+      "signature": "5a4a13fe696b31b86e15d6f194b0757bab82242011985956674308e365957a9d",
       "incident": {
         "id": "component:msyl69slj4cy",
         "name": "Tirana, Albania - (TIA) status",
         "status": "under_maintenance",
         "impact": "under_maintenance",
-        "updated_at": "2026-12-08T05:21:28.346Z",
+        "updated_at": "2026-12-08T13:29:36.380Z",
         "url": "https://www.cloudflarestatus.com/",
         "body": "",
         "first_observed_at": "2026-12-08T05:15:12.665539+00:00",
@@ -1598,13 +1598,13 @@
       }
     },
     "Cloudflare:component:mgy83jclb7m0": {
-      "signature": "ad4e1342bde697da38ab7f507a9d514e54738fb11c7e41f53f8658819d33488d",
+      "signature": "440719cd769be51097845299780142d70ffb432718327d01c89f35e2637e5d2b",
       "incident": {
         "id": "component:mgy83jclb7m0",
         "name": "Campos dos Goytacazes, Brazil - (CAW) status",
         "status": "partial_outage",
         "impact": "partial_outage",
-        "updated_at": "2026-12-08T09:09:06.737Z",
+        "updated_at": "2026-12-08T13:29:36.380Z",
         "url": "https://www.cloudflarestatus.com/",
         "body": "",
         "first_observed_at": "2026-12-08T05:00:14.883822+00:00",
@@ -1624,13 +1624,13 @@
       }
     },
     "Cloudflare:component:wr8jt2slt0cp": {
-      "signature": "dfbf98661ee635548038223632025753944d59023789ebc1b1deeadef4ca31e9",
+      "signature": "a2907395f107bed5afc3a6efd3ae36f3a6fdc5cb79214eb1fb06e88ec9f126f6",
       "incident": {
         "id": "component:wr8jt2slt0cp",
         "name": "New Delhi, India - (DEL) status",
         "status": "under_maintenance",
         "impact": "under_maintenance",
-        "updated_at": "2026-12-08T05:20:57.959Z",
+        "updated_at": "2026-12-08T13:29:36.380Z",
         "url": "https://www.cloudflarestatus.com/",
         "body": "",
         "first_observed_at": "2026-12-08T05:00:14.883901+00:00",
@@ -1650,13 +1650,13 @@
       }
     },
     "Cloudflare:component:wkc7ly9m8s5s": {
-      "signature": "a954fc686b1117f1933b238b9b958c52dbe412d73a6f03becd4b4278fd12e041",
+      "signature": "5711c1efd641917878bed0cb851048c2c1d7c2a485c8b76344c559af4ac15ad7",
       "incident": {
         "id": "component:wkc7ly9m8s5s",
         "name": "Sioux Falls, United States - (FSD) status",
         "status": "under_maintenance",
         "impact": "under_maintenance",
-        "updated_at": "2026-12-08T05:21:28.346Z",
+        "updated_at": "2026-12-08T13:29:36.380Z",
         "url": "https://www.cloudflarestatus.com/",
         "body": "",
         "first_observed_at": "2026-12-08T04:00:15.679772+00:00",
@@ -1676,13 +1676,13 @@
       }
     },
     "Cloudflare:component:xyrwyzgp3vzc": {
-      "signature": "f35a18285de0b74cd296beaf1ef232a00b1623feae2a2575bc3624cdd8fa7536",
+      "signature": "d844b699bbca37ac8f1a128d5c31d19b09a3caa4f669315cc64083d48b6b787d",
       "incident": {
         "id": "component:xyrwyzgp3vzc",
         "name": "Patna, India - (PAT) status",
         "status": "partial_outage",
         "impact": "partial_outage",
-        "updated_at": "2026-12-08T05:21:28.346Z",
+        "updated_at": "2026-12-08T13:29:36.380Z",
         "url": "https://www.cloudflarestatus.com/",
         "body": "",
         "first_observed_at": "2026-12-08T05:00:14.883980+00:00",
@@ -1702,13 +1702,13 @@
       }
     },
     "Cloudflare:component:05rpd663qrcp": {
-      "signature": "671bf61e55d7229887b66e5a220ad377402c6b0073f236c8c8313f15fcb759c8",
+      "signature": "c19216700d30144a8979f5479613af787419be665f27f501160057c5455034c0",
       "incident": {
         "id": "component:05rpd663qrcp",
         "name": "St. George's, Grenada - (GND) status",
         "status": "partial_outage",
         "impact": "partial_outage",
-        "updated_at": "2026-12-08T05:21:28.346Z",
+        "updated_at": "2026-12-08T13:29:36.380Z",
         "url": "https://www.cloudflarestatus.com/",
         "body": "",
         "first_observed_at": "2026-12-08T05:00:14.884047+00:00",
@@ -1806,13 +1806,13 @@
       }
     },
     "Cloudflare:component:t5lpi0dun1rg": {
-      "signature": "efcb7c891e48894adb3880f66d6b9cedcb2804a3a3e3970ed36b77b009093f81",
+      "signature": "7c6272de5d19885f8d922f38209d94c0ff90e48f7dedd692a0035c3be392a8f3",
       "incident": {
         "id": "component:t5lpi0dun1rg",
         "name": "Monterrey, Mexico - (MTY) status",
         "status": "partial_outage",
         "impact": "partial_outage",
-        "updated_at": "2026-12-08T13:04:06.353Z",
+        "updated_at": "2026-12-08T13:29:36.380Z",
         "url": "https://www.cloudflarestatus.com/",
         "body": "",
         "first_observed_at": "2026-12-08T13:15:14.014005+00:00",
@@ -1988,13 +1988,13 @@
       }
     },
     "Cloudflare:component:fhpm9s7sfg3m": {
-      "signature": "507d73acf04ffb5fa622d3962d6960506d9816d64d6063ac39df5a73a0a891bc",
+      "signature": "77703c8a0d059fe96546242002f4023ecf9ef4a43f099658c10fd42391058a06",
       "incident": {
         "id": "component:fhpm9s7sfg3m",
         "name": "Bishkek, Kyrgyzstan - (FRU) status",
         "status": "partial_outage",
         "impact": "partial_outage",
-        "updated_at": "2026-12-08T05:21:28.346Z",
+        "updated_at": "2026-12-08T13:29:36.380Z",
         "url": "https://www.cloudflarestatus.com/",
         "body": "",
         "first_observed_at": "2026-12-08T05:00:14.885149+00:00",
@@ -2040,13 +2040,13 @@
       }
     },
     "Cloudflare:component:cy2hswvcdlb8": {
-      "signature": "f78c75e62f1c1185c1ca0e29363be45842904228992a27615665409710f68dbd",
+      "signature": "be043ebeee1dc9dc3ba5e2cd627b580d75f50d3dadc88a71f82c76b20edc235c",
       "incident": {
         "id": "component:cy2hswvcdlb8",
         "name": "Bhubaneswar, India - (BBI) status",
         "status": "partial_outage",
         "impact": "partial_outage",
-        "updated_at": "2026-12-08T13:04:06.353Z",
+        "updated_at": "2026-12-08T13:29:36.380Z",
         "url": "https://www.cloudflarestatus.com/",
         "body": "",
         "first_observed_at": "2026-12-08T05:00:14.885329+00:00",
@@ -2066,13 +2066,13 @@
       }
     },
     "Cloudflare:component:0bnls29mcbkc": {
-      "signature": "a74c65f2e4a4afb6b5e61bdd4836d458bc21c1bd7eae4f723df4fc5c8f0dc7d7",
+      "signature": "3dbff75f812a34775412216d7fe88529404cf2c9fd5131514d72eb01cafe2306",
       "incident": {
         "id": "component:0bnls29mcbkc",
         "name": "Astana, Kazakhstan - (NQZ) status",
         "status": "partial_outage",
         "impact": "partial_outage",
-        "updated_at": "2026-12-08T13:04:06.353Z",
+        "updated_at": "2026-12-08T13:29:36.380Z",
         "url": "https://www.cloudflarestatus.com/",
         "body": "",
         "first_observed_at": "2026-12-08T13:15:14.015147+00:00",
@@ -2119,105 +2119,105 @@
     }
   },
   "seen": [
-    "3b054d88f05be75c5112a7a390b5b3dc3851d005853ce7a9d037241c114ce759",
-    "28032a4355db26d383b3cad638f5dc7a20d692af36fc9e807123d60d7c085799",
-    "b02d37a168948790ac7152d1be707635f8c7ac380498c9dd4aeab44807e49b7c",
-    "63234cf31ba908d4900d3818aaa627f868d76073c303abdbdc9cac7afac5fe0c",
-    "c2e577a0bdc0c8cf9a56e1c138a3821568e8ecc37402a33fff711b229be9d74a",
-    "94521b8777c407e9af3c5dbfd289d3b1bd8b6b046e393759c24792d76335e6fa",
-    "8924751bc72954c2a8964956f349837a865e90bb0b88dc3e2155fc6c28b7f1b3",
-    "b04b2693edc70d0a54ae5beb2df8c243cd2550784ba6ff6253613e0157819971",
-    "083f4ff82d859a487db5a3706d0749295a2249052214125a2f973bf128f62b75",
-    "43a0e3c32929c9d1c25a81a05235b0e97d9ef78091b8c65d11b533bccb37e0e5",
-    "8274fa0ec4603b393c19e3719690791c4e005a7456952616176be3b6551774ba",
-    "a618db6e9fa6f3fdfa6d86c4dbab52819eec1098e2a3d923193da6928182eed9",
-    "59a63d717d3967a602755beddd031c4363d933001d66cb0d59708a14318dfe05",
-    "ab3fb7c478428730b0ca9549d0e8ba40d3c6b08b67d1d32eba14d83f726da89b",
-    "1c2356e2aa09fa2ac556924a3e258288a9a799997ab1d88698b94a6320da8340",
-    "dfbf98661ee635548038223632025753944d59023789ebc1b1deeadef4ca31e9",
-    "57f9d455f24ed79e3c89648814d6002c1de712ed70398f2bbb8ca3072022be09",
-    "241547b424ab85a64476d587b871d33be65657160cbadb14a686d4ef5523b152",
-    "43dcd0602496ee4c6812d653d86c4964c90f70a61048539d0bc82b3293de69d3",
-    "378edc091ba98d7d639bfe737f9b7bb2d5247c32d1fee264258b1d1671384712",
-    "abeb92632324ac150d4d64a2c9a2f2b1dae2b9cbd57b57534d6b24b1eafc8c4f",
-    "61566de96d4c0e2248187e5af217b581758f095082a4ce2f3f76651536bc3eb4",
-    "252fa4b5c0a64deb2c61c82826e74b7faae68916731a7bf2bdba63fb2ba496a3",
-    "6cc732b111ff98e39d856f46dae554cf95e00fea4ae1a0b730e8a3005d8d8103",
-    "917e67ceec135685741ad239fdd4ba6ad8ed2d20e7cefbc7740466966d5a1232",
-    "1a303ef45e9044f7e94272659dff267821d60d91469342f42a5928162682fb51",
-    "507d73acf04ffb5fa622d3962d6960506d9816d64d6063ac39df5a73a0a891bc",
-    "e3d046805954b9740cfe82ee90d7629601d6b4fb41d418e5128a201e1e15fd21",
-    "4fa584a39c998a80d891cbbef7de5abcf7cfa7f80ade61dc29e9d333a25c93e6",
-    "1843d230520e16a04cc3ff787c5c6e405dd13c3a8b2b3760f49412c20cb033f6",
-    "84b176476591806ef8712268ddf85168f15b3c33e07bcf43b8e39518ef7793d8",
-    "cab6a2871f9194bc42aa9b827162ea0bf9936cd9966e3519d6d2a318f7146de9",
-    "ad729e01ca1e75dff5b1dc953a5a2c1cd289f3cd400baa22913cf8c763c61a82",
-    "8ddfc6c494919c8127feb102c2214e599cc527832e912def9b99e53d73acd5ae",
-    "e1cded60f9ac2fe0ffcef39eb346b6f4f801030e42cdacbfac0b62edf5c61bfa",
-    "f71a1bd0c73df129780f62a4c9b0bbef43fcabcd5fed51a01058551c58caaa88",
     "0f78cbdffa53a833a1c567884af9fbed937eececbd406331207a53355e2c6f2a",
-    "671bf61e55d7229887b66e5a220ad377402c6b0073f236c8c8313f15fcb759c8",
     "42747a48752e3397e60dbd46c467189a5d3d1c26f7a2b1af9a54fc9660db64f6",
-    "294db8eef88c703a5b41b34a86d0937854054a8a8e644ac12cef0c5b143c76ef",
-    "aa7e7f57b746586285b0e4837159a2aa49ed9e69560b0c2f4de472a8baf4c84b",
-    "a413fa6ea2856c76762d0dfb83f425f23c6cbcc8bf985563e6fa14fba2b852ab",
-    "69b2c3c80e74cc9d4a7339dafbc919278f1f1d688e241992f341c47c33e85388",
+    "6cc732b111ff98e39d856f46dae554cf95e00fea4ae1a0b730e8a3005d8d8103",
     "46007c4c8af65389c996721cff1d44fafd970958496565f5adba32e111467a2a",
-    "ee6202bfb75e11d3faffc78729a74a91a820d03c7d505ee298c996a6b984e008",
-    "0d11d4a66d0cbd681508229ae6ad0d43241ccbae8d51b3f5c9a236c0cf68d886",
-    "f2aaa1996b63391e316e8575c9891ae634b2abe0ce8ba22abfd04de99a351b37",
-    "b9318d3cd536978c2fab2276ed2d51e84067ff75f5f7d2731c3a6805291421bd",
     "01ccb392e4fd1608fc35b47c0ef2ae58bbc14a6e7d7f91ed1c7cbb639e766dea",
-    "7bead228e573a88d967b10eec2326dfb2c9472f7d573b4c8e6993e077f21d44f",
-    "f35a18285de0b74cd296beaf1ef232a00b1623feae2a2575bc3624cdd8fa7536",
-    "49c4facbe000dc9afacea94bef12be80800b03f36231c8aafdc818a0ddb31cb9",
-    "5f2e4d69519b88edafd3fd4f9c517d2745450ea896972e4dda3784dbfba2b6a8",
-    "a954fc686b1117f1933b238b9b958c52dbe412d73a6f03becd4b4278fd12e041",
-    "a6b33d3af2021b5bcef33549578d4da44869716265393c48e74bc2405bf4cd16",
-    "ad4e1342bde697da38ab7f507a9d514e54738fb11c7e41f53f8658819d33488d",
-    "171a8d8561fc31d7506ccf2489649ada2fdf9580b387f9ee15163eaf0022644d",
-    "457dd5441147168c394d911b76af6eb2c6113e3743aba4e4429c9bd2ff58ddfc",
-    "d0e37805dddbc808c02d3c8cce18ecd06be4bfb1abb74cedba67b6c468350e25",
-    "591e8c12bdab749a8665e84b940748f1097d0ec3d892bd104559df57fa99e430",
-    "47afff93127e141075b8a73e2b2ee9902934d63089cb8f2a71c2cc7b10b854fe",
-    "7b53ecd4f660f75170c6e251aaa7baf65fcff0c0d1a458857d2eeeee329f307f",
-    "2b530839670a103734ff8f78114990ad422dfd38f549f686b7d494c69f91c9f5",
-    "eb8b372fb074edd7fda0ee79e23a6bf255afd93d285d2a6c89a598739e5326ad",
+    "083f4ff82d859a487db5a3706d0749295a2249052214125a2f973bf128f62b75",
+    "59a63d717d3967a602755beddd031c4363d933001d66cb0d59708a14318dfe05",
+    "43dcd0602496ee4c6812d653d86c4964c90f70a61048539d0bc82b3293de69d3",
+    "0ab7c09da68d25b8dac2a3c5d56af4cb36b90eeb1ab041303f68df9b0049610d",
+    "c2e577a0bdc0c8cf9a56e1c138a3821568e8ecc37402a33fff711b229be9d74a",
+    "1c2356e2aa09fa2ac556924a3e258288a9a799997ab1d88698b94a6320da8340",
     "eb76dfab116629d769cb5f22d6691ac0a086e7ea02c374a9bfa9915f6ded428c",
-    "953cae923371fa86ab16ff10ae0cdd14522b4f97b1df59e0bbba5cb756a793f0",
-    "b172c3ae87ff9a65cca3bf8340ae9bf27c76040f1d0591f583c3eb04cefbecb5",
-    "dd64708e95a741173dce78de4ce41a6c55f33df80107a52955a1fd7af678ea39",
+    "1843d230520e16a04cc3ff787c5c6e405dd13c3a8b2b3760f49412c20cb033f6",
+    "3b054d88f05be75c5112a7a390b5b3dc3851d005853ce7a9d037241c114ce759",
+    "378edc091ba98d7d639bfe737f9b7bb2d5247c32d1fee264258b1d1671384712",
+    "61566de96d4c0e2248187e5af217b581758f095082a4ce2f3f76651536bc3eb4",
+    "aa7e7f57b746586285b0e4837159a2aa49ed9e69560b0c2f4de472a8baf4c84b",
+    "69b2c3c80e74cc9d4a7339dafbc919278f1f1d688e241992f341c47c33e85388",
+    "591e8c12bdab749a8665e84b940748f1097d0ec3d892bd104559df57fa99e430",
+    "241547b424ab85a64476d587b871d33be65657160cbadb14a686d4ef5523b152",
+    "abeb92632324ac150d4d64a2c9a2f2b1dae2b9cbd57b57534d6b24b1eafc8c4f",
     "d799768073dbc7d1fb24ae1c075f5e21be37530a279906b394ad03969db0607a",
-    "88b8d50985ecd9f25c36c5be09ad7d4d62a2c98c0960b292cefbfcfabf42dc3f",
-    "e9114dcf24208f02e262b409d3265b58028f2598f0a16db658c25a1bdc1ed7cd",
-    "0eaf4b9957bc75507ba8dbf3526fc3ca73e4ac8df9e07661b85618f681327de4",
-    "99f025f8d829be054e8e9dd6f8776c47151d463710ff9dcb8591884ffdf3e6e7",
+    "eb8b372fb074edd7fda0ee79e23a6bf255afd93d285d2a6c89a598739e5326ad",
+    "94521b8777c407e9af3c5dbfd289d3b1bd8b6b046e393759c24792d76335e6fa",
+    "49c4facbe000dc9afacea94bef12be80800b03f36231c8aafdc818a0ddb31cb9",
+    "ab3fb7c478428730b0ca9549d0e8ba40d3c6b08b67d1d32eba14d83f726da89b",
+    "7b53ecd4f660f75170c6e251aaa7baf65fcff0c0d1a458857d2eeeee329f307f",
+    "7bead228e573a88d967b10eec2326dfb2c9472f7d573b4c8e6993e077f21d44f",
+    "f71a1bd0c73df129780f62a4c9b0bbef43fcabcd5fed51a01058551c58caaa88",
+    "8924751bc72954c2a8964956f349837a865e90bb0b88dc3e2155fc6c28b7f1b3",
+    "8ddfc6c494919c8127feb102c2214e599cc527832e912def9b99e53d73acd5ae",
     "2c198269f05954b24ecc82f83fe7d5c5a5670841cd85603d9f986f6f4a2c663b",
-    "72c6465efbd25ae6b1ccbec568efb856396c250848b8abbadf455cc44d3eb0e7",
-    "688a04ca55519e539419f76e7399cf6c66fba3b43191bc77c71ce01359140ab0",
-    "e8e7dd007b4cc4c1c3b3dcb8b8fcd79cb52cfc26d7a4c70a4568c981e942a54e",
-    "efcb7c891e48894adb3880f66d6b9cedcb2804a3a3e3970ed36b77b009093f81",
-    "f78c75e62f1c1185c1ca0e29363be45842904228992a27615665409710f68dbd",
-    "a74c65f2e4a4afb6b5e61bdd4836d458bc21c1bd7eae4f723df4fc5c8f0dc7d7",
-    "0ab7c09da68d25b8dac2a3c5d56af4cb36b90eeb1ab041303f68df9b0049610d"
+    "5f2e4d69519b88edafd3fd4f9c517d2745450ea896972e4dda3784dbfba2b6a8",
+    "cab6a2871f9194bc42aa9b827162ea0bf9936cd9966e3519d6d2a318f7146de9",
+    "a6b33d3af2021b5bcef33549578d4da44869716265393c48e74bc2405bf4cd16",
+    "b9318d3cd536978c2fab2276ed2d51e84067ff75f5f7d2731c3a6805291421bd",
+    "43a0e3c32929c9d1c25a81a05235b0e97d9ef78091b8c65d11b533bccb37e0e5",
+    "953cae923371fa86ab16ff10ae0cdd14522b4f97b1df59e0bbba5cb756a793f0",
+    "c807cb9d2b83b3f5264202f38e7bcc3be2b93fe5bac38349e7da19fc949108a6",
+    "ede7e8bf8b9b673aae8ddc1d53dfb45925932c86936a16f30a094199288e4237",
+    "1e937a76007b0aa9d7e081304b6e24571712c2acc0ac2ce6988738fbb3879158",
+    "1f9f09428547b5ab6b03507f259d86796a8719fd27e5e477795d2896cba04865",
+    "b4cc83c450dbb6f4b4d509295337ab9bcb5300859d4cdd5fc52a4a4b05a2e0a4",
+    "07046ba0f4602f3a65a212a94eb73953671bd6cc7208069e4ce45c4e5dd4269c",
+    "683a7ee132ea127ce2e1ad4c082beb25803e3c4ddb3d32f84c52ccb3b8be8ed2",
+    "272f143928c43e5a5c04e203ec60292357930f5a49829d9cb781658f13cfa8d2",
+    "7790466840a8896499d8daf97b1bbf7ade0104f5b8f450dbcef000bc250cb0a9",
+    "30a7592421cae8338b6d4df8cb71faef32cc21cb472020f5b980408d95936b0a",
+    "3ea8c88cfc4de72ca26a0c9b100e291f7b14fc3d3709c8ac22317466e978feae",
+    "ca2e2196b3b45403139a4d9240abd547e059e1d88fd26c15e8daafe413a11823",
+    "a8da05997d580b24e488dc6e4c319116598568233e5905a9b313a2be53e0e019",
+    "459ad30e7804e295fccec623730dfe47e37994441bf7515c37b41d18d45a6ac4",
+    "1575f7f9f0d4fbaa9432bd41a8239b589f200ea59f5dad23391871edc321f47a",
+    "20aa35d501b823864fafcfc1655f46b2ae8c4417d00a22a5ac3a6287936915aa",
+    "488a7f757c0742d5a5a9918f6c6884b42c3b73372fd28c49d9e5dc3da9f53980",
+    "61ceb050f31a249070a975f4cacdb1a43441033835ef876f4a4a4417be3299a4",
+    "84f90777af3b896fc7ecf939acab73468b284b873ba80715b8b2244ff2d0bf13",
+    "b4cda4e3a9c4afc0001e420575119e0e233207df181cc85e51aee3acd1535451",
+    "80fe863e30132008766e4154ab1067a7c59d76e2c8ef08f9f88d998bf14d3544",
+    "62de826512c861426c8b718c95c92ae87f4f1591e7e2d0ab463c1b908eeebde4",
+    "8b279cb1a111c7fbae261c33eb0309fda69bbafa7ba57f00c4cd3d8525deb5ef",
+    "4788392d709215efbc01c0f2ac9d60461bc533e45979df24af839ebc59c888e3",
+    "6adf4e7bb19f844e08d2b0685c7bb9b68550f06d9d4fa4396a7c741f5d903aad",
+    "07db72072df5e797444c441cbe366fd26d7c74880f670252be040c9e681bbcbf",
+    "4da529b4ea18398f169595ae9194399bd260b7a1f5ac183209e14bfb76ec01a9",
+    "63e4455bd8759a571a4f045686eb9eff7761d88d272b733048fcb18c7b6ca787",
+    "27163b8dd9f092e1f387d895084ccb82501cb952eb53ffa776cc6752da41e45c",
+    "32cc162fffcad1bf9f6006602b24eb17d9f617228d46d1b47d6c575d70fd9428",
+    "9a496ccd20873f2f56dc721728eb726764be1d27c8a457ff78efc9017cff473d",
+    "677eede22d3ca89c16b17e05184a3f24d63b0ed9e51689dc81dd92da2c4fbeec",
+    "e8bc598687ad4f04aa3affd9a5542832bc08c88fc72daff00417f553c7a468b4",
+    "5a4a13fe696b31b86e15d6f194b0757bab82242011985956674308e365957a9d",
+    "440719cd769be51097845299780142d70ffb432718327d01c89f35e2637e5d2b",
+    "a2907395f107bed5afc3a6efd3ae36f3a6fdc5cb79214eb1fb06e88ec9f126f6",
+    "5711c1efd641917878bed0cb851048c2c1d7c2a485c8b76344c559af4ac15ad7",
+    "d844b699bbca37ac8f1a128d5c31d19b09a3caa4f669315cc64083d48b6b787d",
+    "c19216700d30144a8979f5479613af787419be665f27f501160057c5455034c0",
+    "7c6272de5d19885f8d922f38209d94c0ff90e48f7dedd692a0035c3be392a8f3",
+    "77703c8a0d059fe96546242002f4023ecf9ef4a43f099658c10fd42391058a06",
+    "be043ebeee1dc9dc3ba5e2cd627b580d75f50d3dadc88a71f82c76b20edc235c",
+    "3dbff75f812a34775412216d7fe88529404cf2c9fd5131514d72eb01cafe2306"
   ],
   "collection_failure": null,
   "source_checks": {
-    "Microsoft 365": "2026-12-08T13:15:13.320676+00:00",
-    "Azure": "2026-12-08T13:15:13.347107+00:00",
-    "Google Workspace": "2026-12-08T13:15:13.429072+00:00",
-    "Google Cloud": "2026-12-08T13:15:13.536788+00:00",
-    "AWS": "2026-12-08T13:15:13.710129+00:00",
-    "Cloudflare": "2026-12-08T13:15:14.009664+00:00",
-    "GitHub": "2026-12-08T13:15:14.247300+00:00",
-    "OpenAI": "2026-12-08T13:15:14.471748+00:00",
-    "Slack": "2026-12-08T13:15:14.573425+00:00",
-    "Zoom": "2026-12-08T13:15:15.176340+00:00"
+    "Microsoft 365": "2026-12-08T13:30:11.531118+00:00",
+    "Azure": "2026-12-08T13:30:11.566297+00:00",
+    "Google Workspace": "2026-12-08T13:30:11.622364+00:00",
+    "Google Cloud": "2026-12-08T13:30:11.775400+00:00",
+    "AWS": "2026-12-08T13:30:11.941538+00:00",
+    "Cloudflare": "2026-12-08T13:30:12.174685+00:00",
+    "GitHub": "2026-12-08T13:30:14.021773+00:00",
+    "OpenAI": "2026-12-08T13:30:14.199625+00:00",
+    "Slack": "2026-12-08T13:30:14.303178+00:00",
+    "Zoom": "2026-12-08T13:30:14.763444+00:00"
   },
-  "full_checked_at": "2026-12-08T13:15:13.262041+00:00",
+  "full_checked_at": "2026-12-08T13:30:11.483100+00:00",
   "korea_only": true,
   "dashboard": {
     "message_id": 25,
-    "signature": "688d2e23f8ab8e9f50aa40fbba5ba0a24557bdf979b5ed153c1c0152cd8fb88e"
+    "signature": "bdf01e078b50837978cb182121c65892412f658b0466af3c5d65b0a3a02a698a"
   }
 }
